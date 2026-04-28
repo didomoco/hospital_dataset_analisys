@@ -1,0 +1,43 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+.python-version
+
+# Virtual environments
+env/
+venv/
+ENV/
+*.venv/
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+
+# Environment variables
+.env
+.env.*
+
+# Test output and caches
+.pytest_cache/
+.tox/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated files
+*.xlsx
+*.pkl
+*.pickle
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
